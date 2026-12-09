@@ -188,6 +188,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Data & Analytics
 
+#### [Longevity Review MCP](https://longevityfrontier.co/api/mcp)
+
+- **Offers:** Public read-only longevity science and US cash-pay blood biomarker price index (27 self-order biomarkers), Levine PhenoAge, HOMA-IR & Omega-3 calculators, 2027 annual lab + clinic spend optimizer, and graded human clinical trial evidence across 55 interventions
+- **Access:** Connect to `https://longevityfrontier.co/api/mcp` via Streamable HTTP, no API key or authentication required
+
 #### [fmcg.network](https://fmcg.network)
 
 - **Offers:** EU regulatory screening for consumer goods: allergen labelling, food additives and E numbers, health claims, nutrition declaration, date marking, cosmetics INCI and detergent labelling, plus supplier discovery
